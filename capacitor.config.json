@@ -1,0 +1,9 @@
+{
+  "appId": "com.runtracker.app",
+  "appName": "Run Tracker",
+  "webDir": "www",
+  "backgroundColor": "#0b0b0e",
+  "android": {
+    "useLegacyBridge": true
+  }
+}
